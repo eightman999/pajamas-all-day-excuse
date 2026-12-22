@@ -1,7 +1,7 @@
 import os
 from pathlib import Path
 
-LINE = "I am not in pajamas all day; I am in a board meeting that never ends, and this fleece two-piece is the only agenda item everyone agreed on."
+LINE = "These aren't pajamas, they're my home office uniform: the meeting moved to my couch at 9, my commute is eleven steps, and HR approved the dress code in my dreams."
 
 
 def main() -> None:
